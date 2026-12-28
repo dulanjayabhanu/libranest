@@ -1,0 +1,11 @@
+services:
+  # Payara server configurations
+  payara:
+    image: payara/server-full:7.2026.12
+    restart: always
+    container_name: bookverse-payara
+    ports:
+      - "8080:8080"
+      - "4848:4848"
+    volumes:
+      - ./bookverse-ear/target/bookverse.ear:/opt/payara/deployments/bookverse.ear
