@@ -1,0 +1,66 @@
+body {
+    font-family: sans-serif;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 0 16px;
+    line-height: 1.5;
+}
+h2, h3 {
+    margin: 16px 0 12px;
+}
+nav {
+    padding: 10px 0;
+    margin-bottom: 16px;
+    border-bottom: 1px solid #ccc;
+}
+nav a {
+    display: inline-block;
+    margin-right: 14px;
+}
+
+form {
+    margin: 12px 0;
+}
+input, select, textarea, button {
+    padding: 6px 10px;
+    margin: 2px 4px;
+    font: inherit;
+}
+label {
+    display: inline-block;
+    margin-right: 10px;
+}
+form + a, body > a {
+    display: inline-block; margin: 8px 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%; margin: 12px 0;
+}
+td {
+    padding: 8px 12px;
+    border-bottom: 1px solid #ddd;
+}
+td form {
+    margin: 0;
+}
+
+ul {
+    padding-left: 20px;
+}
+li {
+    padding: 6px 0;
+}
+
+hr {
+    margin-top: 32px;
+}
+.panel {
+    padding: 0 12px;
+    margin: 12px 0;
+    border: 1px solid #ddd;
+}
+.error {
+    color: red;
+}
