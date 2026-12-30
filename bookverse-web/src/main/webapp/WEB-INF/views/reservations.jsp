@@ -1,6 +1,6 @@
 <%--
   Created by IntelliJ IDEA.
-  User: <developer-name>
+  User: Dulanjaya
   Date: 12/27/2026
   Time: 9:48 AM
   To change this template use File | Settings | File Templates.
@@ -25,7 +25,7 @@
                             <button name="status" value="REJECTED">Reject</button>
                         </c:when>
                         <c:otherwise>
-                            <button name="status" value="CANCELLED">Cancel</button>
+                            <button name="status" value="CANCELED">Cancel</button>
                         </c:otherwise>
                     </c:choose>
                 </form>
