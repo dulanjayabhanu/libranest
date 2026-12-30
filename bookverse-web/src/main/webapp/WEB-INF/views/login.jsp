@@ -1,6 +1,6 @@
 <%--
   Created by IntelliJ IDEA.
-  User: <developer-name>
+  User: Dulanjaya
   Date: 12/26/2026
   Time: 7:10 PM
   To change this template use File | Settings | File Templates.
@@ -19,7 +19,5 @@
     <p>Password: <input type="password" name="password" required></p>
     <button type="submit">Login</button>
 </form>
-
-<a href="${pageContext.request.contextPath}/app/register">Register</a>
 
 <jsp:include page="common/footer.jsp"/>
