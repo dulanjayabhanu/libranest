@@ -6,7 +6,7 @@
 
     <tag>
         <name>role</name>
-        <tag-class>lk.jiat.app.web.tags.RoleTag</tag-class>
+        <tag-class>lk.dulanjaya.app.web.tags.RoleTag</tag-class>
         <body-content>scriptless</body-content>
         <attribute>
             <name>name</name>
@@ -16,7 +16,7 @@
 
     <tag>
         <name>dueStatus</name>
-        <tag-class>lk.jiat.app.web.tags.DueStatusTag</tag-class>
+        <tag-class>lk.dulanjaya.app.web.tags.DueStatusTag</tag-class>
         <body-content>empty</body-content>
         <attribute>
             <name>date</name>

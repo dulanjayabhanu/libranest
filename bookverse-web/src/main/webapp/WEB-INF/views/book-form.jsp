@@ -12,7 +12,7 @@
     <jsp:param name="title" value="Item Form"/>
 </jsp:include>
 
-<jsp:useBean id="book" class="lk.jiat.app.core.models.Book" scope="request"/>
+<jsp:useBean id="book" class="lk.dulanjaya.app.core.models.Book" scope="request"/>
 
 <t:message text="${error}"/>
 <form method="post" action="${pageContext.request.contextPath}/app/book-save">

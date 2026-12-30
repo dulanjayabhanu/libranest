@@ -11,7 +11,7 @@
     <jsp:param name="title" value="Dashboard"/>
 </jsp:include>
 
-<jsp:useBean id="user" class="lk.jiat.app.core.models.User" scope="session"/>
+<jsp:useBean id="user" class="lk.dulanjaya.app.core.models.User" scope="session"/>
 <p>Welcome, <jsp:getProperty name="user" property="name"/> (<jsp:getProperty name="user" property="role"/>)</p>
 
 <c:if test="${sessionScope.user.role == 'LIBRARIAN'}">

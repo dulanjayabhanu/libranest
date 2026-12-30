@@ -12,7 +12,7 @@
     <jsp:param name="title" value="Register"/>
 </jsp:include>
 
-<jsp:useBean id="form" class="lk.jiat.app.core.models.User" scope="request"/>
+<jsp:useBean id="form" class="lk.dulanjaya.app.core.models.User" scope="request"/>
 <jsp:setProperty name="form" property="name"/>
 <jsp:setProperty name="form" property="email"/>
 

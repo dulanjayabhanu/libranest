@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <parent>
-        <groupId>lk.jiat.app</groupId>
+        <groupId>lk.dulanjaya.app</groupId>
         <artifactId>bookverse</artifactId>
         <version>1.0</version>
     </parent>
@@ -15,18 +15,18 @@
 
     <dependencies>
         <dependency>
-            <groupId>lk.jiat.app</groupId>
+            <groupId>lk.dulanjaya.app</groupId>
             <artifactId>bookverse-core</artifactId>
             <version>1.0</version>
         </dependency>
         <dependency>
-            <groupId>lk.jiat.app</groupId>
+            <groupId>lk.dulanjaya.app</groupId>
             <artifactId>bookverse-ejb</artifactId>
             <version>1.0</version>
             <type>ejb</type>
         </dependency>
         <dependency>
-            <groupId>lk.jiat.app</groupId>
+            <groupId>lk.dulanjaya.app</groupId>
             <artifactId>bookverse-web</artifactId>
             <version>1.0</version>
             <type>war</type>
@@ -44,7 +44,7 @@
                     <defaultLibBundleDir>lib</defaultLibBundleDir>
                     <modules>
                         <webModule>
-                            <groupId>lk.jiat.app</groupId>
+                            <groupId>lk.dulanjaya.app</groupId>
                             <artifactId>bookverse-web</artifactId>
                             <contextRoot>/bookverse</contextRoot>
                         </webModule>
