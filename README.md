@@ -1,4 +1,4 @@
-# BookVerse: Multi-Module Jakarta EE Sample
+# Libranest: Multi-Module Jakarta EE Sample
 
 A simple online library portal that shows how to build a multi-module Jakarta EE application and run it on a Dockerized Payara Server.
 
@@ -23,10 +23,10 @@ A simple online library portal that shows how to build a multi-module Jakarta EE
 
 | Module | Packaging | Responsibility |
 |---|---|---|
-| `bookverse-core` | JAR | Models and service interfaces |
-| `bookverse-ejb` | EJB | Session beans and in-memory store |
-| `bookverse-web` | WAR | Controller, filter, JSP views and tags |
-| `bookverse-ear` | EAR | Packages the modules for deployment |
+| `libranest-core` | JAR | Models and service interfaces |
+| `libranest-ejb` | EJB | Session beans and in-memory store |
+| `libranest-web` | WAR | Controller, filter, JSP views and tags |
+| `libranest-ear` | EAR | Packages the modules for deployment |
 
 `web` and `ejb` both depend on `core`. The web module does not depend on the EJB classes; the container injects the implementation at runtime.
 
@@ -45,7 +45,7 @@ mvn clean package
 docker compose up --force-recreate
 ```
 
-Open http://localhost:8080/bookverse/. Build before starting the container, because Compose mounts the generated EAR into Payara.
+Open http://localhost:8080/libranest/. Build before starting the container, because Compose mounts the generated EAR into Payara.
 
 | Role | Email | Password |
 |---|---|---|

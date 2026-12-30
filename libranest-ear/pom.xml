@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>lk.dulanjaya.app</groupId>
+        <artifactId>libranest</artifactId>
+        <version>1.0</version>
+    </parent>
+
+    <artifactId>libranest-ear</artifactId>
+
+    <packaging>ear</packaging>
+
+    <dependencies>
+        <dependency>
+            <groupId>lk.dulanjaya.app</groupId>
+            <artifactId>libranest-core</artifactId>
+            <version>1.0</version>
+        </dependency>
+        <dependency>
+            <groupId>lk.dulanjaya.app</groupId>
+            <artifactId>libranest-ejb</artifactId>
+            <version>1.0</version>
+            <type>ejb</type>
+        </dependency>
+        <dependency>
+            <groupId>lk.dulanjaya.app</groupId>
+            <artifactId>libranest-web</artifactId>
+            <version>1.0</version>
+            <type>war</type>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <finalName>libranest</finalName>
+        <plugins>
+            <plugin>
+                <artifactId>maven-ear-plugin</artifactId>
+                <version>3.3.0</version>
+                <configuration>
+                    <version>10</version> <!-- descriptor version -->
+                    <defaultLibBundleDir>lib</defaultLibBundleDir>
+                    <modules>
+                        <webModule>
+                            <groupId>lk.dulanjaya.app</groupId>
+                            <artifactId>libranest-web</artifactId>
+                            <contextRoot>/libranest</contextRoot>
+                        </webModule>
+                    </modules>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

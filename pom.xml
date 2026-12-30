@@ -4,15 +4,15 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
     <groupId>lk.dulanjaya.app</groupId>
-    <artifactId>bookverse</artifactId>
+    <artifactId>libranest</artifactId>
     <version>1.0</version>
     <packaging>pom</packaging>
 
     <modules>
-        <module>bookverse-core</module>
-        <module>bookverse-ejb</module>
-        <module>bookverse-web</module>
-        <module>bookverse-ear</module>
+        <module>libranest-core</module>
+        <module>libranest-ejb</module>
+        <module>libranest-web</module>
+        <module>libranest-ear</module>
     </modules>
 
     <properties>
